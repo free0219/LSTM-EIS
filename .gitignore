@@ -1,0 +1,48 @@
+# Private/raw data and generated artifacts
+/data/
+/codex_run_outputs*/
+/image/
+/.local-tools/
+*.bin
+*.npz
+*.keras
+*.h5
+*.ckpt
+*.png
+*.csv
+!examples/synthetic_data/**/*.csv
+
+# Local manifests and experiment logs
+*manifest*.csv
+*.log
+/PERMISSION_DIAGNOSIS_*.md
+/AGENTS.md
+/CODEX_WORKFLOW.md
+
+# Legacy and local-only project files
+/py/
+/eis_training/.idea/
+/eis_training/__pycache__/
+/eis_training/rolling_visualization/
+/eis_training/12.29EIS_painting.py
+/eis_training/check_data.py
+/eis_training/dataset_1.py
+/eis_training/data_smooth.py
+/eis_training/data_test.py
+/eis_training/find_odd_point.py
+/eis_training/main.py
+/eis_training/move_eis.py
+/eis_training/show_eis.py
+/eis_training/show_eis_single.py
+
+# Python/editor/secrets
+__pycache__/
+*.py[cod]
+.idea/
+.vscode/
+.env
+.env.*
+*.pem
+*.key
+credentials.*
+secrets.*
